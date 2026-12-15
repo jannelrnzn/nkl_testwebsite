@@ -220,5 +220,9 @@ Statische Website (HTML/CSS/JS, kein Build, kein Backend). Repo:
   entfernt (EU-Plattform seit 20.07.2025 eingestellt), Satz zur Verbraucherschlichtung bleibt; veralteter
   Hinweis am Ende entfernt. Vor Go-live fachlich prüfen lassen.
 - **AGB/Gewährleistung:** von der Originalseite übernommen – Aktualität mit NKL abstimmen.
+- **Inhaltliche Durchsicht durch Uwe Lorenzen vor Go-live (Wunsch Janne, 15.12.2026):** v. a. Produktseite (bisher nur
+  8 Karten mit Kurztext; alte Seite hatte je Produkttyp eigene Unterseiten, z. B. Gleichtaktdrosseln 5 MHz/10 MHz/
+  nanokristallin – klären, was übernommen wird, Datenblätter?), Anwendungsbereiche, Messlabor, Beratung, Unternehmen/
+  Historie, Kennzahlen der Startseite, welche Downloads es gibt. Ergebnis hier eintragen.
 - Bildgrößen: `NKL_ISO9001_Zertifikat.png` (~500 KB) ggf. verkleinern; `NKL_Logo.JPEG`
   wird nirgends verwendet; `firmengelaende.jpg` seit dem Hero-Video ungenutzt (evtl. für Anfahrt).
