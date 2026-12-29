@@ -220,6 +220,12 @@ Statische Website (HTML/CSS/JS, kein Build, kein Backend). Repo:
   entfernt (EU-Plattform seit 20.07.2025 eingestellt), Satz zur Verbraucherschlichtung bleibt; veralteter
   Hinweis am Ende entfernt. Vor Go-live fachlich prüfen lassen.
 - **AGB/Gewährleistung:** von der Originalseite übernommen – Aktualität mit NKL abstimmen.
+- **Produkte – Vorschlag (29.12.2026, noch nicht entschieden):** alte Seite hat je Produktgruppe ZWEI Seiten:
+  `/produkte/<gruppe>/` = Katalog (Typentabellen Bauform/Induktivität/Strom + Maßzeichnungen als PDF, 30+ je Seite) und
+  `/anwendungsbereiche/<gruppe>/` = Erklärung (Funktion, Einsatzgebiete, techn. Hinweise, Materialien). Vorschlag:
+  je Gruppe EINE neue Seite (`produkt-<gruppe>.html`: Erklärung oben, Typentabelle + Maßzeichnungen darunter),
+  Produktübersicht verlinkt die 8 Seiten, Weiterleitungen beider alten Adressen dorthin. Gleichtaktdrosseln: eine Seite
+  mit 3 Abschnitten (5 MHz, 10 MHz, nanokristallin). Kann auch nach dem Go-live kommen.
 - **Inhaltliche Durchsicht durch Uwe Lorenzen vor Go-live (Wunsch Janne, 15.12.2026):** v. a. Produktseite (bisher nur
   8 Karten mit Kurztext; alte Seite hatte je Produkttyp eigene Unterseiten, z. B. Gleichtaktdrosseln 5 MHz/10 MHz/
   nanokristallin – klären, was übernommen wird, Datenblätter?), Anwendungsbereiche, Messlabor, Beratung, Unternehmen/
