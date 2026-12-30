@@ -15,26 +15,26 @@ unternehmen/archiv                  archiv.html
 
 # --- Produkte ---
 produkte                            produkte.html
-produkte/gleichtaktdrosseln-5-mhz   produkte.html#gleichtaktdrosseln
-produkte/gleichtaktdrosseln-10-mhz  produkte.html#gleichtaktdrosseln
-produkte/gleichtaktdrosseln-nanokristallin produkte.html#gleichtaktdrosseln
-produkte/gegentaktdrosseln          produkte.html#gegentaktdrosseln
-produkte/entstörfilter              produkte.html#entstoerfilter
-produkte/speicherdrosseln           produkte.html#speicherdrosseln
-produkte/pfc-drosseln               produkte.html#pfc-drosseln
-produkte/stromwandler               produkte.html#stromwandler
-produkte/übertrager                 produkte.html#uebertrager
+produkte/gleichtaktdrosseln-5-mhz   produkt-gleichtaktdrosseln.html#gleichtaktdrosseln-5-mhz-nizn-ferrit
+produkte/gleichtaktdrosseln-10-mhz  produkt-gleichtaktdrosseln.html#gleichtaktdrosseln-10-mhz-mnzn-ferrit
+produkte/gleichtaktdrosseln-nanokristallin produkt-gleichtaktdrosseln.html#gleichtaktdrosseln-nanokristallin
+produkte/gegentaktdrosseln          produkt-gegentaktdrosseln.html#typen
+produkte/entstörfilter              produkt-entstoerfilter.html#typen
+produkte/speicherdrosseln           produkt-speicherdrosseln.html#typen
+produkte/pfc-drosseln               produkt-pfc-drosseln.html#typen
+produkte/stromwandler               produkt-stromwandler.html#typen
+produkte/übertrager                 produkt-uebertrager.html#typen
 
 # --- Anwendungsbereiche ---
 anwendungsbereiche                  anwendungsbereiche.html
-anwendungsbereiche/gleichtaktdrosseln anwendungsbereiche.html
-anwendungsbereiche/gegentaktdrosseln anwendungsbereiche.html
-anwendungsbereiche/entstörfilter    anwendungsbereiche.html
-anwendungsbereiche/speicherdrosseln anwendungsbereiche.html
-anwendungsbereiche/pfc-drosseln     anwendungsbereiche.html
-anwendungsbereiche/stromwandler     anwendungsbereiche.html
-anwendungsbereiche/übertrager       anwendungsbereiche.html
-anwendungsbereiche/sonderbauformen  anwendungsbereiche.html
+anwendungsbereiche/gleichtaktdrosseln produkt-gleichtaktdrosseln.html
+anwendungsbereiche/gegentaktdrosseln produkt-gegentaktdrosseln.html
+anwendungsbereiche/entstörfilter    produkt-entstoerfilter.html
+anwendungsbereiche/speicherdrosseln produkt-speicherdrosseln.html
+anwendungsbereiche/pfc-drosseln     produkt-pfc-drosseln.html
+anwendungsbereiche/stromwandler     produkt-stromwandler.html
+anwendungsbereiche/übertrager       produkt-uebertrager.html
+anwendungsbereiche/sonderbauformen  produkt-sonderbauformen.html
 anwendungsbereiche/musterkästen     index.html#musterkaesten
 
 # --- Leistungen, Downloads, Kontakt ---
@@ -61,24 +61,24 @@ english/company/business-areas      geschaeftsfelder.html
 english/company/environment         umwelt.html
 english/company/archive             archiv.html
 english/products                    produkte.html
-english/products/common-mode-chokes-5-mhz produkte.html#gleichtaktdrosseln
-english/products/common-mode-chokes-10-mhz produkte.html#gleichtaktdrosseln
-english/products/common-mode-chokes-nanocrystalline produkte.html#gleichtaktdrosseln
-english/products/differential-mode-chokes produkte.html#gegentaktdrosseln
-english/products/emi-suppression-filters produkte.html#entstoerfilter
-english/products/storage-chokes     produkte.html#speicherdrosseln
-english/products/pfc-chokes         produkte.html#pfc-drosseln
-english/products/current-transformers produkte.html#stromwandler
-english/products/transformers       produkte.html#uebertrager
+english/products/common-mode-chokes-5-mhz produkt-gleichtaktdrosseln.html#gleichtaktdrosseln-5-mhz-nizn-ferrit
+english/products/common-mode-chokes-10-mhz produkt-gleichtaktdrosseln.html#gleichtaktdrosseln-10-mhz-mnzn-ferrit
+english/products/common-mode-chokes-nanocrystalline produkt-gleichtaktdrosseln.html#gleichtaktdrosseln-nanokristallin
+english/products/differential-mode-chokes produkt-gegentaktdrosseln.html#typen
+english/products/emi-suppression-filters produkt-entstoerfilter.html#typen
+english/products/storage-chokes     produkt-speicherdrosseln.html#typen
+english/products/pfc-chokes         produkt-pfc-drosseln.html#typen
+english/products/current-transformers produkt-stromwandler.html#typen
+english/products/transformers       produkt-uebertrager.html#typen
 english/application-area            anwendungsbereiche.html
-english/application-area/common-mode-chokes-emi anwendungsbereiche.html
-english/application-area/single-chokes-emi anwendungsbereiche.html
-english/application-area/emi-suppression-filters anwendungsbereiche.html
-english/application-area/storage-chokes anwendungsbereiche.html
-english/application-area/pfc-chokes anwendungsbereiche.html
-english/application-area/current-transformers anwendungsbereiche.html
-english/application-area/transformers anwendungsbereiche.html
-english/application-area/special-designs anwendungsbereiche.html
+english/application-area/common-mode-chokes-emi produkt-gleichtaktdrosseln.html
+english/application-area/single-chokes-emi produkt-gegentaktdrosseln.html
+english/application-area/emi-suppression-filters produkt-entstoerfilter.html
+english/application-area/storage-chokes produkt-speicherdrosseln.html
+english/application-area/pfc-chokes produkt-pfc-drosseln.html
+english/application-area/current-transformers produkt-stromwandler.html
+english/application-area/transformers produkt-uebertrager.html
+english/application-area/special-designs produkt-sonderbauformen.html
 english/application-area/sample-kits index.html#musterkaesten
 english/emc-tests                   messlabor.html
 english/consulting                  beratung.html

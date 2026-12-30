@@ -33,7 +33,7 @@ def header(cur):
             ac=' aria-current="page"' if cur==items else ''
             out.append(f'          <li><a href="{items}"{ac}>{name}</a></li>')
             continue
-        active=any(cur==f for f,_ in items)
+        active=any(cur==f for f,_ in items) or (name=='Produkte' and cur.startswith('produkt-'))  # Produktgruppen-Seiten produkt-*.html
         out.append('          <li class="main-nav__item--dropdown">')
         out.append(f'            <button type="button" class="main-nav__toggle{" is-active" if active else ""}" aria-expanded="false">{name}</button>')
         out.append('            <ul class="dropdown">')

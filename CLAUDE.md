@@ -122,9 +122,22 @@ Statische Website (HTML/CSS/JS, kein Build, kein Backend). Repo:
 - `unternehmen.html` (gekürzt, nur Originaltext), `historie.html` (Zeitleiste, Fotos
   Klaus und Uwe Lorenzen), `geschaeftsfelder.html`, `umwelt.html`, `archiv.html`
   (= „Aktuelles & Archiv“, alle Beiträge, siehe unten).
-- `produkte.html` (Karten mit „Anfrage stellen“ → Kontaktformular),
+- `produkte.html` (Karten → Produktgruppen-Seiten, siehe unten),
   `anwendungsbereiche.html` (Schaltplan + Typenbezeichnung; Musterkästen entfernt),
   `messlabor.html` (Originaltext + 4 Laborfotos), `beratung.html`.
+- **Produktgruppen-Seiten (30.12.2026, vor Go-live übernommen, Wunsch Janne):** `produkt-<gruppe>.html` für
+  gleichtaktdrosseln, gegentaktdrosseln, entstoerfilter, speicherdrosseln, pfc-drosseln, stromwandler, uebertrager,
+  sonderbauformen. Alte Jimdo-Seite hatte je Gruppe ZWEI Seiten (`/produkte/<gruppe>/` = Katalog,
+  `/anwendungsbereiche/<gruppe>/` = Erklärung) → jetzt zusammengeführt: oben Erklärung (Originaltext, `.prose`) mit
+  Seitenkasten (`.product-aside`: Produktbild, Sprunglinks, „Anfrage stellen“), darunter „Typen & Maßzeichnungen“
+  (`#typen`) als `.type-card` je Baureihe mit `.type-table` (4 Spalten wie im Original, Werte untereinander, weil
+  Spalten nicht immer zeilenweise zusammengehören; Handy: Felder untereinander). Gleichtaktdrosseln: 3 Abschnitte
+  (< 10 MHz, > 5 MHz, nanokristallin) mit eigener Erklärung. 96 Baureihen, 50 Maßzeichnungen (NKL-eigene PDFs von
+  2015) unter `assets/masszeichnungen/` (bewusst NICHT in `assets/downloads/`, sonst in der CMS-Mediathek).
+  Seiten sind statisches HTML (einmalig aus der alten Seite erzeugt) – Änderungen direkt im HTML. Menü: Gruppe
+  „Produkte“ ist auf `produkt-*.html` aktiv (`tools/menue.py`), keine eigenen Menüpunkte. Verlinkt von
+  `produkte.html` (Karten) und Startseite (Produktwelt-Kacheln ganz klickbar). Alte Adressen (deutsch + englisch)
+  leiten auf die passende Seite (`#typen` bzw. Gleichtakt-Abschnitt). Aktualität der Tabellen/PDFs klärt Uwe.
 - `downloads.html` (Bereiche `unternehmen`, `schulungen`, `information`), `praesentationen.html` (`praesentationen`):
   Einträge aus dem CMS (siehe „Downloads & Präsentationen“); ohne Datei Badge „In Vorbereitung“.
 - `kontakt.html`, `kontaktformular.html`, `anfahrt.html` (Google-Maps-iframe, direkt eingebunden).
@@ -220,15 +233,8 @@ Statische Website (HTML/CSS/JS, kein Build, kein Backend). Repo:
   entfernt (EU-Plattform seit 20.07.2025 eingestellt), Satz zur Verbraucherschlichtung bleibt; veralteter
   Hinweis am Ende entfernt. Vor Go-live fachlich prüfen lassen.
 - **AGB/Gewährleistung:** von der Originalseite übernommen – Aktualität mit NKL abstimmen.
-- **Produkte – Vorschlag (29.12.2026, noch nicht entschieden):** alte Seite hat je Produktgruppe ZWEI Seiten:
-  `/produkte/<gruppe>/` = Katalog (Typentabellen Bauform/Induktivität/Strom + Maßzeichnungen als PDF, 30+ je Seite) und
-  `/anwendungsbereiche/<gruppe>/` = Erklärung (Funktion, Einsatzgebiete, techn. Hinweise, Materialien). Vorschlag:
-  je Gruppe EINE neue Seite (`produkt-<gruppe>.html`: Erklärung oben, Typentabelle + Maßzeichnungen darunter),
-  Produktübersicht verlinkt die 8 Seiten, Weiterleitungen beider alten Adressen dorthin. Gleichtaktdrosseln: eine Seite
-  mit 3 Abschnitten (5 MHz, 10 MHz, nanokristallin). Kann auch nach dem Go-live kommen.
-- **Inhaltliche Durchsicht durch Uwe Lorenzen vor Go-live (Wunsch Janne, 15.12.2026):** v. a. Produktseite (bisher nur
-  8 Karten mit Kurztext; alte Seite hatte je Produkttyp eigene Unterseiten, z. B. Gleichtaktdrosseln 5 MHz/10 MHz/
-  nanokristallin – klären, was übernommen wird, Datenblätter?), Anwendungsbereiche, Messlabor, Beratung, Unternehmen/
+- **Inhaltliche Durchsicht durch Uwe Lorenzen vor Go-live (Wunsch Janne, 15.12.2026):** v. a. Produktseiten (seit 30.12.2026
+  mit Typentabellen + Maßzeichnungen von der alten Seite – noch aktuell? fehlen Typen?), Anwendungsbereiche, Messlabor, Beratung, Unternehmen/
   Historie, Kennzahlen der Startseite, welche Downloads es gibt. Ergebnis hier eintragen.
 - Bildgrößen: `NKL_ISO9001_Zertifikat.png` (~500 KB) ggf. verkleinern; `NKL_Logo.JPEG`
   wird nirgends verwendet; `firmengelaende.jpg` seit dem Hero-Video ungenutzt (evtl. für Anfahrt).
