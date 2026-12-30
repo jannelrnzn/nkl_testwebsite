@@ -104,7 +104,8 @@ Statische Website (HTML/CSS/JS, kein Build, kein Backend). Repo:
 
 ## Hosting / Domain (Stand 16.10.2026, per DNS geprüft)
 
-- **Go-live geplant zwischen Weihnachten und Neujahr 2026** (Janne, 15.12.2026). Stand 15.12.: DNS unverändert
+- **Go-live verschoben: geht vermutlich erst Ende Januar 2027 weiter** (Janne, 30.12.2026; vorher geplant zwischen
+  Weihnachten und Neujahr). Nächster Schritt: IONOS-Zugang von Uwe, dann Kontaktformular, Datenschutz, Umzug. Stand 15.12.: DNS unverändert
   (IONOS-Nameserver/-Mail, www → Jimdo). Zugangsdaten IONOS bei Uwe Lorenzen angefragt (Mail-Entwurf 15.12.).
 
 - Domain nkl-emv.de und E-Mail (MX `mx00/mx01.ionos.de`) bei **IONOS**.
